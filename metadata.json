@@ -1,0 +1,6 @@
+{
+  "name": "SNIPER PULSE: SLOW-MO ASSASSIN",
+  "description": "Tactical cyberpunk rooftop sniping action-shooter with 2.5D/3D perspective rendering, wind ballistics, steady-breath slow-motion, bullet-time kill cam, 12 handcrafted missions, upgrade shop, and procedural Web Audio soundtrack.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
